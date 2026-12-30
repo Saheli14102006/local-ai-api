@@ -55,11 +55,10 @@ The application runs as a Linux systemd service named `new.service`. It is confi
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/local-ai-api.git
+git clone https://github.com/Saheli14102206/local-ai-api.git
 cd local-ai-api
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username.
 
 ### 2. Create a virtual environment
 
@@ -82,7 +81,6 @@ Install Ollama, then download the model:
 ollama pull llama3.2
 ```
 
-Make sure the Ollama service is running.
 
 ### 5. Run the FastAPI application
 
@@ -90,7 +88,6 @@ Make sure the Ollama service is running.
 uvicorn main:app --host 0.0.0.0 --port 8000
 ```
 
-Open the API documentation in your browser:
 
 `http://localhost:8000/docs`
 
